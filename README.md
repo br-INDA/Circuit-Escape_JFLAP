@@ -1,14 +1,14 @@
-# JFLAP part (10 marks) - Circuit Escape
+# JFLAP part  - Circuit Escape
 
 Files: `jflap/mission1_wires.jff`, `mission2_reactor.jff`, `mission3_bomb.jff` + `*_tests.txt`
 (regenerate any time with `python3 make_jff.py`; the same tables drive the game, so game = JFLAP).
 
 ## Rubric -> what to show
-| Marks | Rubric item | What to do |
-|---|---|---|
-| 3 (CO3) | Problem description & automata design | Open each .jff. Explain alphabet, states, qD trap. Mission 3 = intersection of 4 simple DFAs (starts 1, no 00, ends 101, odd #1s), minimised to 7 states + trap. State = (progress through "101", parity of 1s). |
-| 4 (CO4) | Testing valid/invalid strings | JFLAP: **Input > Multiple Run** > *Load Inputs* > pick `*_tests.txt` > Run Inputs. Screenshot the Accept/Reject table. (The game's DFA TEST LAB screen shows the same table: press TAB on the win screen.) Also **Input > Step by State** for one accepted and one rejected string. |
-| 3 (CO1) | Justification / viva | See Q&A below. |
+Rubric item | What to do |
+|---|---|
+| Problem description & automata design | Open each .jff. Explain alphabet, states, qD trap. Mission 3 = intersection of 4 simple DFAs (starts 1, no 00, ends 101, odd #1s), minimised to 7 states + trap. State = (progress through "101", parity of 1s). |
+| Testing valid/invalid strings | JFLAP: **Input > Multiple Run** > *Load Inputs* > pick `*_tests.txt` > Run Inputs. Screenshot the Accept/Reject table. (The game's DFA TEST LAB screen shows the same table: press TAB on the win screen.) Also **Input > Step by State** for one accepted and one rejected string. |
+| Justification / viva | See Q&A below. |
 
 ## Extra JFLAP features worth demoing (cheap, impressive)
 - **Convert > Minimize DFA** on mission3 -> shows it is already minimal.
